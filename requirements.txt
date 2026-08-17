@@ -1,0 +1,5 @@
+python-telegram-bot[rate-limiter]>=21.6
+httpx>=0.27
+python-dotenv>=1.0
+cryptography>=42.0
+solders>=0.26.0
